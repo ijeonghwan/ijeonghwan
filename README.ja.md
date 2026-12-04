@@ -69,6 +69,12 @@ STFT解析、フィルタリング、フェーズボコーダ、グラニュラ�
 - **担当**：企画からGUI設計、信号処理の実装まで全工程
 - `MATLAB` `DSP` `STFT` `App Designer`
 
+### 📈 [Auto CoinT Trading](https://github.com/2022-ELCO-Exhibition/Auto_CoinT_Trading)
+
+強化学習（A2C）エージェントに売買戦略を学習させる自動売買の実験（2022 ELCO展示会に出品）
+
+- `Python` `Jupyter Notebook` `Reinforcement Learning`
+
 ## 🌱 活動
 
 | 期間 | 活動 |

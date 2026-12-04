@@ -69,6 +69,12 @@ STFT 분석, 필터링, 위상 보코더, 그래뉼러·FM 합성을 하나로 �
 - **역할**: 기획부터 GUI 설계, 신호처리 구현까지 전 과정
 - `MATLAB` `DSP` `STFT` `App Designer`
 
+### 📈 [Auto CoinT Trading](https://github.com/2022-ELCO-Exhibition/Auto_CoinT_Trading)
+
+강화학습(A2C) 에이전트로 매매 전략을 학습시키는 자동매매 실험 (2022 ELCO 전시회 출품)
+
+- `Python` `Jupyter Notebook` `Reinforcement Learning`
+
 ## 🌱 활동
 
 | 기간 | 활동 |

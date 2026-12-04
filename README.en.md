@@ -69,6 +69,12 @@ An audio signal-processing tool that brings together STFT analysis, filtering, a
 - **Role**: everything from planning to GUI design and signal-processing implementation
 - `MATLAB` `DSP` `STFT` `App Designer`
 
+### 📈 [Auto CoinT Trading](https://github.com/2022-ELCO-Exhibition/Auto_CoinT_Trading)
+
+An automated-trading experiment that trains a reinforcement-learning (A2C) agent on a trading strategy (shown at the 2022 ELCO exhibition)
+
+- `Python` `Jupyter Notebook` `Reinforcement Learning`
+
 ## 🌱 Activities
 
 | Period | Activity |
