@@ -2,6 +2,10 @@
   <img src="assets/banner.svg" alt="Lee Jeonghwan - Embedded and Automotive Software" width="100%">
 </p>
 
+<p align="center">
+  <b>한국어</b> · <a href="https://github.com/ijeonghwan/ijeonghwan/blob/main/README.en.md">English</a> · <a href="https://github.com/ijeonghwan/ijeonghwan/blob/main/README.ja.md">日本語</a>
+</p>
+
 ## 👋 안녕하세요, 이정환입니다
 
 임베디드와 차량 소프트웨어에 관심이 있는 개발자입니다.
