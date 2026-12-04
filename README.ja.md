@@ -76,6 +76,19 @@ STFT解析、フィルタリング、フェーズボコーダ、グラニュラ�
 - オープンソースの [RLTrader](https://github.com/quantylab/rltrader) をベースに、展示会のデモ向けに構成と設定を変更
 - `Python` `PyTorch` `Reinforcement Learning`
 
+## 💻 SSAFY プロジェクト
+
+Samsung 青年SWアカデミー（SSAFY）の教育課程で作成したプロジェクトです。
+
+| プロジェクト | 内容 | 技術 |
+|---|---|---|
+| [ゴールデンタイム](https://github.com/ijeonghwan/goldentime-photo-planner) | 天の川・日の出・日没・海割れをいつどこで撮れるかを計画するエージェント。天文・気象・潮汐・移動時間のデータを重ねて撮影可能な時間を計算 | Python, FastAPI, Agent, RAG |
+| [LocalHub](https://github.com/ijeonghwan/localhub) | ソウルのスポット・祭り・生活情報を韓国語・英語・日本語で探せるローカルコミュニティWebサービス | Vue 3, Vite, Netlify Functions |
+| [StudyMate](https://github.com/ijeonghwan/studymate) | 学習記録と目標達成率を管理し、AIコーチングを提供するREST API（2人ペア） | Java, Spring Boot, MyBatis, MySQL |
+| [チームプルメイト](https://github.com/ijeonghwan/teamplmate-chatbot) | 議事録やチームルールから、誰が何をすると決めたかを探すドキュメントチャットボット（2人ペア） | Python, FastAPI, Chroma, RAG |
+| [ビルリョスダ](https://github.com/ijeonghwan/borrow-db) | 校内の共用物品の貸出・返却を管理するWebサービス（2人ペア） | Java, Servlet/JSP, JDBC, MySQL |
+| [Game Lab](https://github.com/ijeonghwan/game-lab-rag) | ゲームを選ぶとWikidataとWikipediaから根拠を探して答えるRAGサービス | Python, Streamlit, LangGraph, Chroma |
+
 ## 🏆 受賞
 
 | 時期 | 受賞 | 大会 |

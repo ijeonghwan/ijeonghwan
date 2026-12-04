@@ -76,6 +76,19 @@ An automated-trading experiment in which a reinforcement-learning (A2C) agent le
 - Based on the open-source [RLTrader](https://github.com/quantylab/rltrader), with the setup trimmed and reconfigured for the exhibition demo
 - `Python` `PyTorch` `Reinforcement Learning`
 
+## 💻 SSAFY Projects
+
+Projects built during the Samsung Software Academy for Youth (SSAFY) program.
+
+| Project | Description | Stack |
+|---|---|---|
+| [GoldenTime](https://github.com/ijeonghwan/goldentime-photo-planner) | Agent that plans when and where to photograph the Milky Way, sunrise, sunset and sea-parting by overlaying astronomy, weather, tide and travel-time data | Python, FastAPI, Agent, RAG |
+| [LocalHub](https://github.com/ijeonghwan/localhub) | Local community web service for exploring Seoul places, festivals and living information in Korean, English and Japanese | Vue 3, Vite, Netlify Functions |
+| [StudyMate](https://github.com/ijeonghwan/studymate) | REST API that tracks study logs and goal progress and offers AI coaching (pair project) | Java, Spring Boot, MyBatis, MySQL |
+| [TeamplMate](https://github.com/ijeonghwan/teamplmate-chatbot) | Document chatbot that finds who agreed to do what in a team's meeting notes and rules (pair project) | Python, FastAPI, Chroma, RAG |
+| [Borrow](https://github.com/ijeonghwan/borrow-db) | Web service for managing rental and return of shared campus equipment (pair project) | Java, Servlet/JSP, JDBC, MySQL |
+| [Game Lab](https://github.com/ijeonghwan/game-lab-rag) | RAG service that answers questions about a chosen game with evidence from Wikidata and Wikipedia | Python, Streamlit, LangGraph, Chroma |
+
 ## 🏆 Awards
 
 | Date | Award | Competition |
