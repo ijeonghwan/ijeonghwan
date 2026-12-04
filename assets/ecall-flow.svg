@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="eCall system: Camera ECU sends warn and video over ROS2 to the UI ECU and Gateway ECU; the Gateway sends CAN commands to the Control ECU and an MQTT SOS message">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1320"/><stop offset="1" stop-color="#12283a"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".03"/></pattern></defs>
+  <style>.flow{animation:flow 1.2s linear infinite} @keyframes flow{to{stroke-dashoffset:-16}}
+  .warn{animation:warn 6s steps(1) infinite} @keyframes warn{0%{fill:#9db2c4}45%{fill:#ffb454}80%{fill:#ff6b6b}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+  <rect width="1200" height="330" rx="16" fill="url(#bg)"/><rect width="1200" height="330" rx="16" fill="url(#grid)"/>
+  <text x="60" y="44" font-size="14" fill="#9db2c4" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" letter-spacing="2">FACE DETECTION BASED eCALL · SIGNAL FLOW</text>
+  <path id="a" d="M280,112 H500" fill="none" stroke="#3fd0b6" stroke-opacity=".28" stroke-width="2"/>
+    <path class="flow" d="M280,112 H500" fill="none" stroke="#3fd0b6" stroke-width="2" stroke-dasharray="6 10"/>
+    <circle r="5" fill="#3fd0b6"><animateMotion dur="2.2s" begin="0s" repeatCount="indefinite"><mpath href="#a"/></animateMotion></circle>
+    <text x="390" y="100" text-anchor="middle" font-size="13" fill="#3fd0b6" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">ROS2 · warn</text>
+  <path id="b" d="M700,112 H920" fill="none" stroke="#3fd0b6" stroke-opacity=".28" stroke-width="2"/>
+    <path class="flow" d="M700,112 H920" fill="none" stroke="#3fd0b6" stroke-width="2" stroke-dasharray="6 10"/>
+    <circle r="5" fill="#3fd0b6"><animateMotion dur="1.6s" begin="0.6s" repeatCount="indefinite"><mpath href="#b"/></animateMotion></circle>
+    <text x="810" y="100" text-anchor="middle" font-size="13" fill="#3fd0b6" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">CAN · 500 kbps</text>
+  <path id="c" d="M180,150 V224" fill="none" stroke="#3fd0b6" stroke-opacity=".28" stroke-width="2"/>
+    <path class="flow" d="M180,150 V224" fill="none" stroke="#3fd0b6" stroke-width="2" stroke-dasharray="6 10"/>
+    <circle r="5" fill="#3fd0b6"><animateMotion dur="1.8s" begin="0.3s" repeatCount="indefinite"><mpath href="#c"/></animateMotion></circle>
+    <text x="196" y="192" text-anchor="start" font-size="13" fill="#3fd0b6" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">ROS2 · warn, video</text>
+  <path id="d" d="M600,150 V224" fill="none" stroke="#6ea8ff" stroke-opacity=".28" stroke-width="2"/>
+    <path class="flow" d="M600,150 V224" fill="none" stroke="#6ea8ff" stroke-width="2" stroke-dasharray="6 10"/>
+    <circle r="5" fill="#6ea8ff"><animateMotion dur="2.6s" begin="1s" repeatCount="indefinite"><mpath href="#d"/></animateMotion></circle>
+    <text x="616" y="192" text-anchor="start" font-size="13" fill="#6ea8ff" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">MQTT · help</text>
+  <g><rect x="80" y="74" width="200" height="76" rx="10" fill="#101d2c" stroke="#3b556b" stroke-width="1.5"/><text x="180" y="107" text-anchor="middle" font-size="19" font-weight="700" fill="#f2f6fa" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Camera ECU</text><text x="180" y="130" text-anchor="middle" font-size="13" fill="#9db2c4" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">face → warning count</text></g>
+  <g><rect x="500" y="74" width="200" height="76" rx="10" fill="#101d2c" stroke="#3b556b" stroke-width="1.5"/><text x="600" y="107" text-anchor="middle" font-size="19" font-weight="700" fill="#f2f6fa" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Gateway ECU</text><text x="600" y="130" text-anchor="middle" font-size="13" fill="#9db2c4" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">decide · dispatch</text></g>
+  <g><rect x="920" y="74" width="200" height="76" rx="10" fill="#101d2c" stroke="#3b556b" stroke-width="1.5"/><text x="1020" y="107" text-anchor="middle" font-size="19" font-weight="700" fill="#f2f6fa" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Control ECU</text><text x="1020" y="130" text-anchor="middle" font-size="13" fill="#9db2c4" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">motor · LED · CAN IDS</text></g>
+  <g><rect x="80" y="224" width="200" height="76" rx="10" fill="#101d2c" stroke="#3fd0b6" stroke-width="2.5"/><text x="180" y="257" text-anchor="middle" font-size="19" font-weight="700" fill="#f2f6fa" font-family="'Segoe UI',Helvetica,Arial,sans-serif">UI ECU</text><text x="180" y="280" text-anchor="middle" font-size="13" fill="#9db2c4" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">warning · SOS screen</text><g><rect x="208" y="212" width="62" height="24" rx="12" fill="#3fd0b6"/><text x="239" y="229" text-anchor="middle" font-size="12" font-weight="700" fill="#0b1320" font-family="'Segoe UI',Helvetica,Arial,sans-serif">MY PART</text></g></g>
+  <g><rect x="500" y="224" width="200" height="76" rx="10" fill="#101d2c" stroke="#3b556b" stroke-width="1.5"/><text x="600" y="257" text-anchor="middle" font-size="19" font-weight="700" fill="#f2f6fa" font-family="'Segoe UI',Helvetica,Arial,sans-serif">SOS receivers</text><text x="600" y="280" text-anchor="middle" font-size="13" fill="#9db2c4" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace">rescue request</text></g>
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13"><text x="920" y="246" fill="#9db2c4">warning count</text>
+  <text x="920" y="270" class="warn" fill="#9db2c4">&lt; 30 normal · ≥ 30 warning · ≥ 100 SOS</text>
+  <text x="920" y="294" fill="#5d7388">max latency 2.2 ms · 0 loss / 10k</text></g>
+</svg>

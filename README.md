@@ -41,6 +41,10 @@
 
 운전자 얼굴을 분석해 졸음·전방 미주시를 감지하면 **경고 → 구조 요청 → 차량 제어**까지 수행하는 다중 ECU 시스템
 
+<p align="center">
+  <a href="https://github.com/ijeonghwan/face-detection-ecall"><img src="assets/ecall-flow.svg" alt="eCall 신호 흐름: Camera ECU가 ROS2로 UI ECU와 Gateway ECU에 경고 값을 보내고, Gateway가 CAN으로 Control ECU를 제어하며 MQTT로 SOS를 보낸다" width="100%"></a>
+</p>
+
 - **역할**: UI ECU 설계·개발 (C++ ROS2 노드), 카메라 구동, 요구사항 분석
 - **결과**: ECU 간 단방향 지연 최대 2.2 ms · 1만 건 전송 중 누락 0건
 - `C++` `ROS2` `CAN Bus` `MQTT` `Raspberry Pi` `FreeRTOS`
@@ -66,3 +70,7 @@ STFT 분석, 필터링, 위상 보코더, 그래뉼러·FM 합성을 하나로 �
 |---|---|
 | 2019 – | 국민대학교 전자공학부 학술소모임 **ELCO** · 2024–2025 회장 |
 | 2023, 2025 | 한국과학창의재단 **쏙쏙캠프** 교육봉사 · 2025 팀장 |
+
+<p align="center">
+  <img src="assets/footer.svg" alt="" width="100%">
+</p>
