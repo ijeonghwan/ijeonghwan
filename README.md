@@ -76,6 +76,13 @@ STFT 분석, 필터링, 위상 보코더, 그래뉼러·FM 합성을 하나로 �
 - 오픈소스 [RLTrader](https://github.com/quantylab/rltrader)를 기반으로 전시회 시연에 맞게 구성과 설정을 변경
 - `Python` `PyTorch` `Reinforcement Learning`
 
+## 🏆 수상
+
+| 시기 | 수상 | 대회 |
+|---|---|---|
+| 2026.03 | **혁신상** · 자율주행 모빌리티 레이스 1/10 Advanced 부문 ([상장](https://github.com/ijeonghwan/ijeonghwan/blob/main/assets/award-ev-autonomous-2026.jpg)) | 제5회 국제 대학생 EV 자율주행 경진대회 (제13회 국제e모빌리티엑스포 조직위원회 · 세계전기차협의회 주관) |
+| 2022.12 | **입선** · 지능형 휴머노이드 부문 (팀 ELCO) | 제20회 임베디드 소프트웨어 경진대회 (임베디드소프트웨어·시스템산업협회) |
+
 ## 🌱 활동
 
 | 기간 | 활동 |

@@ -76,6 +76,13 @@ An automated-trading experiment in which a reinforcement-learning (A2C) agent le
 - Based on the open-source [RLTrader](https://github.com/quantylab/rltrader), with the setup trimmed and reconfigured for the exhibition demo
 - `Python` `PyTorch` `Reinforcement Learning`
 
+## 🏆 Awards
+
+| Date | Award | Competition |
+|---|---|---|
+| Mar 2026 | **Innovation Award** · Autonomous Mobility Race 1/10 Advanced ([certificate](https://github.com/ijeonghwan/ijeonghwan/blob/main/assets/award-ev-autonomous-2026.jpg)) | 5th International University EV Autonomous Driving Competition (organized by the 13th International e-Mobility Expo Organizing Committee and the Global EV Association Network) |
+| Dec 2022 | **Honorable Mention (입선)** · Intelligent Humanoid division (Team ELCO) | 20th Embedded Software Contest (Korea Embedded Software and System Industry Association, KESSIA) |
+
 ## 🌱 Activities
 
 | Period | Activity |

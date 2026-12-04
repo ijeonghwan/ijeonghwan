@@ -76,6 +76,13 @@ STFT解析、フィルタリング、フェーズボコーダ、グラニュラ�
 - オープンソースの [RLTrader](https://github.com/quantylab/rltrader) をベースに、展示会のデモ向けに構成と設定を変更
 - `Python` `PyTorch` `Reinforcement Learning`
 
+## 🏆 受賞
+
+| 時期 | 受賞 | 大会 |
+|---|---|---|
+| 2026.03 | **革新賞** · 自動運転モビリティレース 1/10 Advanced 部門（[賞状](https://github.com/ijeonghwan/ijeonghwan/blob/main/assets/award-ev-autonomous-2026.jpg)） | 第5回 国際大学生EV自動運転競技大会（第13回 国際eモビリティエキスポ組織委員会 · 世界電気自動車協議会 主管） |
+| 2022.12 | **入選** · 知能型ヒューマノイド部門（チーム ELCO） | 第20回 組込みソフトウェア競技大会（韓国組込みソフトウェア・システム産業協会、KESSIA） |
+
 ## 🌱 活動
 
 | 期間 | 活動 |
