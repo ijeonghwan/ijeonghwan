@@ -71,9 +71,10 @@ STFT解析、フィルタリング、フェーズボコーダ、グラニュラ�
 
 ### 📈 [Auto CoinT Trading](https://github.com/2022-ELCO-Exhibition/Auto_CoinT_Trading)
 
-強化学習（A2C）エージェントに売買戦略を学習させる自動売買の実験（2022 ELCO展示会に出品）
+強化学習（A2C）エージェントが株価チャートから買い・売り・様子見を判断するよう学習させる自動売買の実験（2022 ELCO展示会に出品）
 
-- `Python` `Jupyter Notebook` `Reinforcement Learning`
+- オープンソースの [RLTrader](https://github.com/quantylab/rltrader) をベースに、展示会のデモ向けに構成と設定を変更
+- `Python` `PyTorch` `Reinforcement Learning`
 
 ## 🌱 活動
 

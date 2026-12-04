@@ -71,9 +71,10 @@ An audio signal-processing tool that brings together STFT analysis, filtering, a
 
 ### 📈 [Auto CoinT Trading](https://github.com/2022-ELCO-Exhibition/Auto_CoinT_Trading)
 
-An automated-trading experiment that trains a reinforcement-learning (A2C) agent on a trading strategy (shown at the 2022 ELCO exhibition)
+An automated-trading experiment in which a reinforcement-learning (A2C) agent learns to buy, sell or hold from stock price charts (shown at the 2022 ELCO exhibition)
 
-- `Python` `Jupyter Notebook` `Reinforcement Learning`
+- Based on the open-source [RLTrader](https://github.com/quantylab/rltrader), with the setup trimmed and reconfigured for the exhibition demo
+- `Python` `PyTorch` `Reinforcement Learning`
 
 ## 🌱 Activities
 

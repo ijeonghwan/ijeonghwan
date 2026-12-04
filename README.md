@@ -71,9 +71,10 @@ STFT 분석, 필터링, 위상 보코더, 그래뉼러·FM 합성을 하나로 �
 
 ### 📈 [Auto CoinT Trading](https://github.com/2022-ELCO-Exhibition/Auto_CoinT_Trading)
 
-강화학습(A2C) 에이전트로 매매 전략을 학습시키는 자동매매 실험 (2022 ELCO 전시회 출품)
+강화학습(A2C) 에이전트가 주가 차트를 보고 매수·매도·관망을 결정하도록 학습시키는 자동매매 실험 (2022 ELCO 전시회 출품)
 
-- `Python` `Jupyter Notebook` `Reinforcement Learning`
+- 오픈소스 [RLTrader](https://github.com/quantylab/rltrader)를 기반으로 전시회 시연에 맞게 구성과 설정을 변경
+- `Python` `PyTorch` `Reinforcement Learning`
 
 ## 🌱 활동
 
